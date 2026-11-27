@@ -1,38 +1,55 @@
-# Format: Frage;Antwort1;Antwort2;Antwort3;Antwort4;RichtigeNummer(1-4)
+# Format: Fach;Frage;Antwort1;Antwort2;Antwort3;Antwort4;RichtigeNummer(1-4)
 # Zeilen mit # sind Kommentare und werden ignoriert.
-# Leere Zeilen werden ebenfalls ignoriert.
-#
-# ============================================================
-#  ALLGEMEINWISSEN
-# ============================================================
 
-Was ist die Hauptstadt von Deutschland?;Berlin;München;Hamburg;Köln;1
-Welches ist das größte Land der Erde (nach Fläche)?;USA;Russland;China;Kanada;2
-In welchem Jahr begann der Zweite Weltkrieg?;1935;1937;1939;1941;3
-Wie viele Kontinente gibt es auf der Erde?;5;6;7;8;3
-Welches chemische Symbol steht für Gold?;Go;Gd;Ag;Au;4
-Wie viele Stunden hat ein Tag?;12;24;36;48;2
-Welches Tier ist das schnellste Landtier der Welt?;Gepard;Löwe;Pferd;Adler;1
-Welche Sprache wird in Brasilien gesprochen?;Spanisch;Englisch;Portugiesisch;Französisch;3
-Wer malte die Mona Lisa?;Michelangelo;Raffael;Leonardo da Vinci;Donatello;3
-Wie viele Spieler hat eine Fußball-Mannschaft auf dem Feld?;9;10;11;12;3
+# INFORMATIK (10 Fragen)
 
-# ============================================================
-#  JAVA-GRUNDLAGEN
-# ============================================================
+Informatik;Was ist Java?;Eine Insel;Eine Programmiersprache;Ein Kaffee;Ein Auto;2
+Informatik;Welches Keyword definiert eine Klasse?;function;class;struct;def;2
+Informatik;Mit welchem Keyword deklariert man eine Konstante?;const;final;static;immutable;2
+Informatik;Welche Methode startet ein Java-Programm?;start();main();run();init();2
+Informatik;Wie viele Bytes hat ein int in Java?;2;4;8;16;2
+Informatik;Welche Dateiendung hat eine Java-Quelldatei?;.class;.java;.jar;.txt;2
+Informatik;Was bedeutet OOP?;Object Oriented Programming;Open Office Program;Only One Program;Output Oriented Process;1
+Informatik;Welches Paket enthält ArrayList?;java.util;java.io;java.lang;java.net;1
+Informatik;Welche Schleife läuft garantiert mindestens einmal?;for;while;do-while;foreach;3
+Informatik;Womit kommentiert man in Java eine einzelne Zeile?;/* */;//;#;<!-- -->;2
 
-Welches Keyword definiert eine Klasse in Java?;function;class;struct;def;2
-Mit welchem Keyword deklariert man in Java eine Konstante?;const;final;static;immutable;2
-Welche Methode startet ein Java-Programm?;start();main();run();init();2
-Wie viele Bytes hat ein int in Java?;2;4;8;16;2
-Welches Paket enthält ArrayList?;java.util;java.io;java.lang;java.net;1
-Welche Schleife läuft garantiert mindestens einmal?;for;while;do-while;foreach;3
-Welche Dateiendung hat eine Java-Quelldatei?;.class;.java;.jar;.txt;2
-Was bedeutet OOP?;Object Oriented Programming;Open Office Program;Only One Program;Output Oriented Process;1
-Wie viele Primzahlen liegen zwischen 1 und 10?;3;4;5;6;2
-Was ist der Rückgabetyp einer Methode, die nichts zurückgibt?;null;empty;void;none;3
-Welches Interface ermöglicht das Sortieren eigener Klassen in Java?;Sortable;Orderable;Comparable;Iterable;3
-Was bewirkt das Keyword "static" in Java?;Methode kann überschrieben werden;Element gehört zur Klasse statt zur Instanz;Element ist unveränderlich;Element ist privat;2
-Welche Collection erlaubt keine doppelten Einträge?;ArrayList;LinkedList;HashSet;TreeMap;3
-Wie wird in Java eine Ausnahme ausgelöst?;raise Exception;throw new Exception();error();Exception.throw();2
-Was ist der Standardwert eines int-Feldes in Java?;null;-1;0;undefined;3
+# MATHEMATIK (10 Fragen)
+
+Mathematik;Was ist 5 * 5?;20;25;30;35;2
+Mathematik;Was ist die Wurzel aus 9?;2;3;4;5;2
+Mathematik;Wie viele Primzahlen gibt es zwischen 1 und 10?;3;4;5;6;2
+Mathematik;Was ist 10 - 4?;5;6;7;8;2
+Mathematik;Was ist 2 + 2?;3;4;5;6;2
+Mathematik;Wie viel ist 7 * 8?;54;56;58;60;2
+Mathematik;Was ist 100 / 4?;20;25;30;40;2
+Mathematik;Wie viele Grad hat ein rechter Winkel?;45;90;180;360;2
+Mathematik;Was ist 3 hoch 3?;9;27;33;81;2
+Mathematik;Wie heißt die längste Seite im rechtwinkligen Dreieck?;Ankathete;Gegenkathete;Hypotenuse;Diagonale;3
+
+
+# GESCHICHTE (10 Fragen)
+
+Geschichte;Wann fiel die Berliner Mauer?;1985;1989;1990;1991;2
+Geschichte;Wer war der erste Bundeskanzler?;Adenauer;Brandt;Kohl;Schmidt;1
+Geschichte;In welchem Jahr endete der Zweite Weltkrieg?;1943;1944;1945;1946;3
+Geschichte;Wer entdeckte Amerika?;Kolumbus;Magellan;Cook;Vasco da Gama;1
+Geschichte;Wann begann der Erste Weltkrieg?;1912;1914;1916;1918;2
+Geschichte;In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?;1945;1949;1955;1961;2
+Geschichte;Wer war der erste Mensch auf dem Mond?;Juri Gagarin;Neil Armstrong;Buzz Aldrin;Michael Collins;2
+Geschichte;In welchem Jahr fiel die Sowjetunion?;1989;1990;1991;1992;3
+Geschichte;Wer war der Anführer der Nationalsozialisten?;Hitler;Hindenburg;Goethe;Schiller;1
+Geschichte;Wann begann die Französische Revolution?;1776;1789;1799;1804;2
+
+# ALLGEMEINWISSEN (10 Fragen)
+
+Allgemeinwissen;Was ist die Hauptstadt von Deutschland?;Berlin;München;Hamburg;Köln;1
+Allgemeinwissen;Welches chemische Symbol hat Gold?;Ag;Au;Fe;Go;2
+Allgemeinwissen;Wie viele Kontinente gibt es?;5;6;7;8;3
+Allgemeinwissen;Welcher Planet ist der Sonne am nächsten?;Venus;Merkur;Mars;Erde;2
+Allgemeinwissen;Wie viele Beine hat eine Spinne?;6;8;10;12;2
+Allgemeinwissen;Welches ist das größte Land der Welt?;China;USA;Russland;Kanada;3
+Allgemeinwissen;Wie viele Bundesländer hat Deutschland?;14;15;16;17;3
+Allgemeinwissen;Welches Tier ist das größte der Welt?;Elefant;Blauwal;Giraffe;Hai;2
+Allgemeinwissen;Wie viele Minuten hat eine Stunde?;30;45;60;90;3
+Allgemeinwissen;Welche Farbe entsteht, wenn man Blau und Gelb mischt?;Grün;Orange;Lila;Rot;1
