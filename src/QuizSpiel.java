@@ -1,12 +1,12 @@
 import java.io.*;
 import java.util.*;
 
-public class Quizspiel {
+public class QuizSpiel {
 
     // GLOBALE VARIABLEN
     static String FRAGEN_DATEI = "data/fragen.txt";
     static String HIGHSCORE_DATEI = "data/highscore.txt";
-    static Scanner scanner = new Scanner(System.in)
+    static Scanner scanner = new Scanner(System.in);
   
     // 1. AMINE: HAUPTMENÜ & STEUERUNG
        public static void main(String[] args) {
@@ -40,52 +40,61 @@ public class Quizspiel {
 
     public static void spieleQuiz() {
         // Mahmouds Methode aufrufen
-        List<String> alleFragen = ladeFragen();
-
-        if (alleFragen.size() == 0) {
+        String[] alleFragen = ladeFragen().toArray(new String[0]);
+         // pruefen ob Fragen vorhanden sind
+        if (alleFragen.length == 0) {
             System.out.println("Fehler: Keine Fragen gefunden.");
             return;
         }
+        
+        // Fächer festlegen
+        String[] faecher = {"Allgemeinwissen", "Mathematik", "Informatik"};
+        
 
-        // Fächer herausfinden (ohne doppelte Nennungen)
-        List<String> faecher = new ArrayList<>();
-        for (int i = 0; i < alleFragen.size(); i++) {
-            String zeile = alleFragen.get(i);
-            String fach = zeile.split(";")[0];
-            if (!faecher.contains(fach)) {
-                faecher.add(fach);
-            }
-        }
-
-        // User Story 1: Fach auswählen
+        // User Story 1: Fach auswaelen
         System.out.println("\n--- FACH AUSWÄHLEN ---");
-        for (int i = 0; i < faecher.size(); i++) {
-            System.out.println((i + 1) + ") " + faecher.get(i));
+        for (int i = 0; i < faecher.length; i++) {
+            System.out.println((i + 1) + ") " + faecher[i]);
         }
+
         System.out.print("Wähle eine Nummer: ");
+        String fachWahl = scanner.nextLine();
 
-        int fachWahl = 0;
-        try {
-            fachWahl = Integer.parseInt(scanner.nextLine());
-        } catch (Exception e) {
-            System.out.println("Ungültige Eingabe!");
-            return;
+
+        String gewaehltesFach;
+
+        if (fachWahl.equals("1")) {
+           gewaehltesFach = faecher[0];
+        } else if (fachWahl.equals("2")) {
+           gewaehltesFach = faecher[1];
+        } else if (fachWahl.equals("3")) {
+           gewaehltesFach = faecher[2];
+        } else {
+           System.out.println("Ungültige Eingabe!");
+          return;
         }
 
-        if (fachWahl < 1 || fachWahl > faecher.size()) {
-            System.out.println("Ungültige Zahl!");
-            return;
-        }
+        System.out.println("Gewähltes Fach: " + gewaehltesFach);
 
-        String gewaehltesFach = faecher.get(fachWahl - 1);
 
         // Fragen für das gewählte Fach filtern
-        List<String> gefilterteFragen = new ArrayList<>();
-        for (int i = 0; i < alleFragen.size(); i++) {
-            String zeile = alleFragen.get(i);
-            if (zeile.startsWith(gewaehltesFach + ";")) {
-                gefilterteFragen.add(zeile);
+        String[] gefilterteFragen = new String[10];
+        int anzahl = 0;
+
+        for (int i = 0; i < alleFragen.length; i++) {
+
+           String zeile = alleFragen[i];
+           String[] teile = zeile.split(";");
+
+           if (teile[0].equals(gewaehltesFach) && anzahl < gefilterteFragen.length) {
+              gefilterteFragen[anzahl] = zeile;
+              anzahl++;
             }
+        }
+        // Prüfen, ob Fragen zum gewählten Fach vorhanden sind
+        if (anzahl == 0) {
+           System.out.println("Keine Fragen für dieses Fach gefunden.");
+           return;
         }
 
         // Namen abfragen
@@ -100,9 +109,10 @@ public class Quizspiel {
         System.out.println("\nViel Erfolg, " + name + "!");
 
         // Fragen stellen
-        for (int i = 0; i < gefilterteFragen.size(); i++) {
-            String zeile = gefilterteFragen.get(i);
-            String[] teile = zeile.split(";");
+        
+        for (int i = 0; i < anzahl; i++) {
+          String zeile = gefilterteFragen[i];
+          String[] teile = zeile.split(";");
 
             // teile[0] = Fach, teile[1] = Frage, teile[2-5] = Antworten, teile[6] = Richtige
             String frage = teile[1];
@@ -110,7 +120,6 @@ public class Quizspiel {
             String antwort2 = teile[3];
             String antwort3 = teile[4];
             String antwort4 = teile[5];
-            int richtige = Integer.parseInt(teile[6]);
 
             System.out.println("\nFrage " + (i + 1) + ": " + frage);
             System.out.println("1) " + antwort1);
@@ -119,26 +128,25 @@ public class Quizspiel {
             System.out.println("4) " + antwort4);
             System.out.print("Deine Antwort (1-4): ");
 
-            int antwort = 0;
-            try {
-                antwort = Integer.parseInt(scanner.nextLine());
-            } catch (Exception e) {
-                System.out.println("Ungültige Eingabe! Zählt als falsch.");
-            }
+            String antwort = scanner.nextLine();
 
-            if (antwort == richtige) {
-                System.out.println("Richtig!");
-                punkte++;
+            if (antwort.equals(teile[6])) {
+               System.out.println("Richtig!");
+               punkte++;
             } else {
-                System.out.println("Falsch! Richtig wäre: " + richtige);
+              System.out.println("Falsch! Richtig wäre: " + teile[6]);
+        
             }
         }
 
         // User Story 4: Ergebnis
+        
         System.out.println("\n=== ERGEBNIS ===");
         System.out.println("Spieler: " + name);
-        System.out.println("Punkte: " + punkte + " von " + gefilterteFragen.size());
+        System.out.println("Fach: " + gewaehltesFach);
+        System.out.println("Punkte: " + punkte + " von " + anzahl);
 
+         // Highscore speichern
         // Mahmouds Methode aufrufen
         speichereHighscore(name, punkte);
     }
