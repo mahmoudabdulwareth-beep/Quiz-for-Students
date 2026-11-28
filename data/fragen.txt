@@ -28,19 +28,6 @@ Mathematik;Was ist 3 hoch 3?;9;27;33;81;2
 Mathematik;Wie heißt die längste Seite im rechtwinkligen Dreieck?;Ankathete;Gegenkathete;Hypotenuse;Diagonale;3
 
 
-# GESCHICHTE (10 Fragen)
-
-Geschichte;Wann fiel die Berliner Mauer?;1985;1989;1990;1991;2
-Geschichte;Wer war der erste Bundeskanzler?;Adenauer;Brandt;Kohl;Schmidt;1
-Geschichte;In welchem Jahr endete der Zweite Weltkrieg?;1943;1944;1945;1946;3
-Geschichte;Wer entdeckte Amerika?;Kolumbus;Magellan;Cook;Vasco da Gama;1
-Geschichte;Wann begann der Erste Weltkrieg?;1912;1914;1916;1918;2
-Geschichte;In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?;1945;1949;1955;1961;2
-Geschichte;Wer war der erste Mensch auf dem Mond?;Juri Gagarin;Neil Armstrong;Buzz Aldrin;Michael Collins;2
-Geschichte;In welchem Jahr fiel die Sowjetunion?;1989;1990;1991;1992;3
-Geschichte;Wer war der Anführer der Nationalsozialisten?;Hitler;Hindenburg;Goethe;Schiller;1
-Geschichte;Wann begann die Französische Revolution?;1776;1789;1799;1804;2
-
 # ALLGEMEINWISSEN (10 Fragen)
 
 Allgemeinwissen;Was ist die Hauptstadt von Deutschland?;Berlin;München;Hamburg;Köln;1
