@@ -7,11 +7,10 @@ public class QuizSpiel {
     static String FRAGEN_DATEI = "data/fragen.txt";
     static String HIGHSCORE_DATEI = "data/highscore.txt";
     static Scanner scanner = new Scanner(System.in);
-  
+
     // 1. AMINE: HAUPTMENÜ & STEUERUNG
-       public static void main(String[] args) {
+    public static void main(String[] args) {
         System.out.println("=== LERNQUIZ ZUR PRUEFUNGSVORBEREITUNG ===");
-        System.out.println(" GEBEN SIE IHRE NAME:");
 
         boolean laeuft = true;
         while (laeuft) {
@@ -21,13 +20,19 @@ public class QuizSpiel {
             System.out.println("3) Beenden");
             System.out.print("Deine Auswahl: ");
 
-            String eingabe = scanner.nextLine();
+            int eingabe;
+            if (scanner.hasNextInt()) {
+                eingabe = scanner.nextInt();
+            } else {
+                eingabe = 0;
+            }
+            scanner.nextLine();
 
-            if (eingabe.equals("1")) {
+            if (eingabe == 1) {
                 spieleQuiz();
-            } else if (eingabe.equals("2")) {
+            } else if (eingabe == 2) {
                 zeigeHighscores();
-            } else if (eingabe.equals("3")) {
+            } else if (eingabe == 3) {
                 System.out.println("Auf Wiedersehen!");
                 laeuft = false;
             } else {
@@ -35,6 +40,8 @@ public class QuizSpiel {
             }
         }
     }
+
+
 
     // 2. PRAXEDE: SPIELLOGIK & FACHAUSWAHL
 
