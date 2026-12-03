@@ -4,9 +4,8 @@ import java.util.*;
 public class QuizSpiel {
 
     // GLOBALE VARIABLEN
-    static String FRAGEN_DATEI = "data/fragen.txt";
-    static String HIGHSCORE_DATEI = "data/highscore.txt";
-    static Scanner scanner = new Scanner(System.in);
+    public static String FRAGEN_DATEI = "data/fragen.txt";
+    public static Scanner scanner = new Scanner(System.in);
 
     // 1. AMINE: HAUPTMENÜ & STEUERUNG
     public static void main(String[] args) {
@@ -31,7 +30,7 @@ public class QuizSpiel {
             if (eingabe == 1) {
                 spieleQuiz();
             } else if (eingabe == 2) {
-                zeigeHighscores();
+                HighScore.showHighscores();
             } else if (eingabe == 3) {
                 System.out.println("Auf Wiedersehen!");
                 laeuft = false;
@@ -137,7 +136,7 @@ public class QuizSpiel {
 
             String antwort = scanner.nextLine();
 
-            if (antwort.equals(teile[6])) {
+            if (checkAnswer(antwort, teile[6])) {
                System.out.println("Richtig!");
                punkte++;
             } else {
@@ -145,17 +144,25 @@ public class QuizSpiel {
         
             }
         }
+        // Endergebnis anzeigen
+        showResult(name, gewaehltesFach, punkte, anzahl);
 
-        // User Story 4: Ergebnis
-        
+        // Highscore speichern
+        // Mahmouds Methode aufrufens
+        Score myScore = new Score(name, punkte);
+        HighScore.saveHighscore(myScore);
+    }
+
+    // Melina - User Story 3, 4 Erweiterung
+    private static boolean checkAnswer(String userAnswer, String correctAnswer) {
+        return userAnswer.equals(correctAnswer);
+    }
+
+    private static void showResult(String username, String subject, int points, int totalQuestions) {
         System.out.println("\n=== ERGEBNIS ===");
-        System.out.println("Spieler: " + name);
-        System.out.println("Fach: " + gewaehltesFach);
-        System.out.println("Punkte: " + punkte + " von " + anzahl);
-
-         // Highscore speichern
-        // Mahmouds Methode aufrufen
-        speichereHighscore(name, punkte);
+        System.out.println("Spieler: " + username);
+        System.out.println("Fach: " + subject);
+        System.out.println("Punkte: " + points + " von " + totalQuestions);
     }
 
     // =========================================================
@@ -179,69 +186,5 @@ public class QuizSpiel {
             System.out.println("Fehler beim Lesen der Datei: " + e.getMessage());
         }
         return fragen;
-    }
-
-    public static void speichereHighscore(String name, int punkte) {
-        try {
-            // "true" bedeutet: Daten hinten anhängen, nicht überschreiben
-            FileWriter fw = new FileWriter(HIGHSCORE_DATEI, true);
-            BufferedWriter bw = new BufferedWriter(fw);
-
-            bw.write(name + ";" + punkte);
-            bw.newLine();
-            bw.close();
-
-            System.out.println("Highscore gespeichert!");
-        } catch (Exception e) {
-            System.out.println("Fehler beim Speichern: " + e.getMessage());
-        }
-    }
-
-    // =========================================================
-    // 4. MELINA: HIGHSCORES ANZEIGEN UND SORTIEREN
-    // =========================================================
-    public static void zeigeHighscores() {
-        List<String> zeilen = new ArrayList<>();
-
-        try {
-            FileReader fr = new FileReader(HIGHSCORE_DATEI);
-            BufferedReader br = new BufferedReader(fr);
-
-            String zeile = br.readLine();
-            while (zeile != null) {
-                if (zeile.length() > 0) {
-                    zeilen.add(zeile);
-                }
-                zeile = br.readLine();
-            }
-            br.close();
-        } catch (Exception e) {
-            System.out.println("Noch keine Highscores vorhanden.");
-            return;
-        }
-
-        // Ganz einfache Sortierung (Bubble Sort) - ohne komplizierte Technik!
-        for (int i = 0; i < zeilen.size(); i++) {
-            for (int j = 0; j < zeilen.size() - 1 - i; j++) {
-                // Punkte auslesen
-                int punkte1 = Integer.parseInt(zeilen.get(j).split(";")[1]);
-                int punkte2 = Integer.parseInt(zeilen.get(j + 1).split(";")[1]);
-
-                // Wenn der nächste mehr Punkte hat, tauschen wir
-                if (punkte1 < punkte2) {
-                    String temp = zeilen.get(j);
-                    zeilen.set(j, zeilen.get(j + 1));
-                    zeilen.set(j + 1, temp);
-                }
-            }
-        }
-
-        System.out.println("\n--- TOP 5 HIGHSCORES ---");
-        for (int i = 0; i < zeilen.size(); i++) {
-            if (i == 5) break; // Nur die besten 5 zeigen
-
-            String[] teile = zeilen.get(i).split(";");
-            System.out.println((i + 1) + ". " + teile[0] + " - " + teile[1] + " Punkte");
-        }
     }
 }
