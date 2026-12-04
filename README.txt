@@ -29,7 +29,10 @@ PROJEKTSTRUKTUR
 ---------------
 JavaQuiz/
 ├── src/
-│   └── QuizSpiel.java       (Hauptklasse – gesamter Quellcode)
+│  ├── Hauptmenue.java
+   ├── HighscoreAnzeige.java
+   ├── QuizSpiel.java
+   └── Spiellogik.java
 ├── data/
 │   ├── fragen.txt           (Fragedatenbank im Textformat)
 │   └── highscore.txt        (Highscore-Speicher, wird automatisch befüllt)
