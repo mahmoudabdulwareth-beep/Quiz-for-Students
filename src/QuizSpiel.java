@@ -8,8 +8,9 @@ public class QuizSpiel {
     static String HIGHSCORE_DATEI = "data/highscore.txt";
     static Scanner scanner = new Scanner(System.in);
 
-    // 1. AMINE: HAUPTMENÜ & STEUERUNG
+    // 1. AMINE: Hauptmenü ist jetzt in der Klasse Hauptmenue
     public static void main(String[] args) {
+<<<<<<< HEAD
         System.out.println("=== LERNQUIZ ZUR PRUEFUNGSVORBEREITUNG ===");
 
         boolean laeuft = true;
@@ -39,6 +40,9 @@ public class QuizSpiel {
                 System.out.println("Falsche Eingabe! Bitte 1, 2 oder 3 wählen.");
             }
         }
+=======
+        Hauptmenue.starten();
+>>>>>>> 70bb53b9b28aca66614d71b0dc969e6e036ecdfa
     }
 
 
