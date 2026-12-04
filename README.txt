@@ -31,7 +31,7 @@ JavaQuiz/
 ├── src/
 │  ├── Hauptmenue.java
    ├── HighscoreAnzeige.java
-   ├── QuizSpiel.java
+   ├── Quizspiel.java
    └── Spiellogik.java
 ├── data/
 │   ├── fragen.txt           (Fragedatenbank im Textformat)
