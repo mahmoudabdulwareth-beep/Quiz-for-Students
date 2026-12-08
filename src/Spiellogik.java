@@ -92,7 +92,7 @@ public class Spiellogik{
 
             String antwort = QuizSpiel.scanner.nextLine();
 
-            if (antwort.equals(teile[6])) {
+            if (checkAnswer(antwort, teile[6])) {
                System.out.println("Richtig!");
                punkte++;
             } else {
@@ -101,17 +101,24 @@ public class Spiellogik{
             }
         }
 
-        // User Story 4: Ergebnis
-        
-        System.out.println("\n=== ERGEBNIS ===");
-        System.out.println("Spieler: " + name);
-        System.out.println("Fach: " + gewaehltesFach);
-        System.out.println("Punkte: " + punkte + " von " + anzahl);
+        // Endergebnis anzeigen
+         showResult(name, gewaehltesFach, punkte, anzahl);
 
          // Highscore speichern
-        // Mahmouds Methode aufrufen
-         QuizSpiel.speichereHighscore(name, punkte);
+         Score myScore = new Score(name, punkte);
+         HighScore.saveHighscore(myScore);
     }
 
+      // Melina - User Story 3 und 4 Erweiterung
+      private static boolean checkAnswer(String userAnswer, String correctAnswer) {
+         return userAnswer.equals(correctAnswer);
+      }
+
+      private static void showResult(String username, String subject, int points, int totalQuestions) {
+         System.out.println("\n=== ERGEBNIS ===");
+         System.out.println("Spieler: " + username);
+         System.out.println("Fach: " + subject);
+         System.out.println("Punkte: " + points + " von " + totalQuestions);
+      }
 
 }

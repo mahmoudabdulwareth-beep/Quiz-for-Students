@@ -25,9 +25,9 @@
                 QuizSpiel.scanner.nextLine();
 
                 if (eingabe == 1) {
-                    QuizSpiel.spieleQuiz();
+                    Spiellogik.spieleQuiz();
                 } else if (eingabe == 2) {
-                    QuizSpiel.zeigeHighscores();
+                    HighScore.showHighscores();
                 } else if (eingabe == 3) {
                     System.out.println("Auf Wiedersehen!");
                     laeuft = false;
