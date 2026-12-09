@@ -1,42 +1,39 @@
 # Format: Fach;Frage;Antwort1;Antwort2;Antwort3;Antwort4;RichtigeNummer(1-4)
 # Zeilen mit # sind Kommentare und werden ignoriert.
 
-# INFORMATIK (10 Fragen)
+# ENGLISCH (10 Fragen)
+Englisch;Was heißt "Hund" auf Englisch?;Cat;Dog;Mouse;Bird;2
+Englisch;Wie sagt man "Apfel" auf Englisch?;Apple;Banana;Orange;Pear;1
+Englisch;Welche Farbe ist "green"?;Rot;Blau;Gelb;Grün;4
+Englisch;Was ist die englische Zahl für "3"?;One;Two;Three;Four;3
+Englisch;Wie heißt "Schule" auf Englisch?;House;School;Store;Park;2
+Englisch;Was bedeutet "I am happy"?;Ich bin traurig;Ich bin müde;Ich bin glücklich;Ich bin hungrig;3
+Englisch;Wie sagt man "Wasser" auf Englisch?;Juice;Water;Milk;Tea;2
+Englisch;Was heißt "Mutter" auf Englisch?;Father;Brother;Sister;Mother;4
+Englisch;Welches englische Wort bedeutet "Buch"?;Pen;Book;Table;Chair;2
+Englisch;Was bedeutet "Good morning"?;Gute Nacht;Guten Abend;Guten Morgen;Auf Wiedersehen;3
 
-Informatik;Was ist Java?;Eine Insel;Eine Programmiersprache;Ein Kaffee;Ein Auto;2
-Informatik;Welches Keyword definiert eine Klasse?;function;class;struct;def;2
-Informatik;Mit welchem Keyword deklariert man eine Konstante?;const;final;static;immutable;2
-Informatik;Welche Methode startet ein Java-Programm?;start();main();run();init();2
-Informatik;Wie viele Bytes hat ein int in Java?;2;4;8;16;2
-Informatik;Welche Dateiendung hat eine Java-Quelldatei?;.class;.java;.jar;.txt;2
-Informatik;Was bedeutet OOP?;Object Oriented Programming;Open Office Program;Only One Program;Output Oriented Process;1
-Informatik;Welches Paket enthält ArrayList?;java.util;java.io;java.lang;java.net;1
-Informatik;Welche Schleife läuft garantiert mindestens einmal?;for;while;do-while;foreach;3
-Informatik;Womit kommentiert man in Java eine einzelne Zeile?;/* */;//;#;<!-- -->;2
+# DEUTSCH (10 Fragen)
+Deutsch;Welcher Buchstabe ist ein Vokal?;B;M;A;T;3
+Deutsch;Wie viele Buchstaben hat das Alphabet?;24;25;26;27;3
+Deutsch;Wie schreibt man das Tier mit den langen Ohren?;Haser;Hase;Haase;Hasse;2
+Deutsch;Welches Wort ist ein Nomen (Namenwort)?;laufen;schön;Haus;und;3
+Deutsch;Was ist das Gegenteil von "groß"?;breit;hoch;klein;lang;3
+Deutsch;Wie viele Silben hat das Wort "Schule"?;1;2;3;4;2
+Deutsch;Welcher Satz ist richtig geschrieben?;Der hund bellt.;Der Hund bellt.;der Hund bellt.;Der Hund Bellt.;2
+Deutsch;Was ist der Plural (Mehrzahl) von "Baum"?;Bäume;Bäumen;Baums;Baum;1
+Deutsch;Welches Wort ist ein Verb (Tunwort)?;Tisch;springen;rot;Haus;2
+Deutsch;Wie schreibt man die Zahl "7" als Wort?;Sibn;Sieben;Siben;Siiben;2
+
 
 # MATHEMATIK (10 Fragen)
-
-Mathematik;Was ist 5 * 5?;20;25;30;35;2
-Mathematik;Was ist die Wurzel aus 9?;2;3;4;5;2
-Mathematik;Wie viele Primzahlen gibt es zwischen 1 und 10?;3;4;5;6;2
-Mathematik;Was ist 10 - 4?;5;6;7;8;2
-Mathematik;Was ist 2 + 2?;3;4;5;6;2
-Mathematik;Wie viel ist 7 * 8?;54;56;58;60;2
-Mathematik;Was ist 100 / 4?;20;25;30;40;2
-Mathematik;Wie viele Grad hat ein rechter Winkel?;45;90;180;360;2
-Mathematik;Was ist 3 hoch 3?;9;27;33;81;2
-Mathematik;Wie heißt die längste Seite im rechtwinkligen Dreieck?;Ankathete;Gegenkathete;Hypotenuse;Diagonale;3
-
-
-# ALLGEMEINWISSEN (10 Fragen)
-
-Allgemeinwissen;Was ist die Hauptstadt von Deutschland?;Berlin;München;Hamburg;Köln;1
-Allgemeinwissen;Welches chemische Symbol hat Gold?;Ag;Au;Fe;Go;2
-Allgemeinwissen;Wie viele Kontinente gibt es?;5;6;7;8;3
-Allgemeinwissen;Welcher Planet ist der Sonne am nächsten?;Venus;Merkur;Mars;Erde;2
-Allgemeinwissen;Wie viele Beine hat eine Spinne?;6;8;10;12;2
-Allgemeinwissen;Welches ist das größte Land der Welt?;China;USA;Russland;Kanada;3
-Allgemeinwissen;Wie viele Bundesländer hat Deutschland?;14;15;16;17;3
-Allgemeinwissen;Welches Tier ist das größte der Welt?;Elefant;Blauwal;Giraffe;Hai;2
-Allgemeinwissen;Wie viele Minuten hat eine Stunde?;30;45;60;90;3
-Allgemeinwissen;Welche Farbe entsteht, wenn man Blau und Gelb mischt?;Grün;Orange;Lila;Rot;1
+Mathematik;Was ist 8 + 7?;15;14;16;17;1
+Mathematik;Wie viel ist 20 - 5?;10;15;20;25;2
+Mathematik;Was ist 3 * 4?;7;10;12;14;3
+Mathematik;Wie viel ist 10 / 2?;2;4;5;10;3
+Mathematik;Wie viele Ecken hat ein Dreieck?;2;3;4;5;2
+Mathematik;Was ist die größere Zahl: 45;45 oder 54?;54;Beide gleich;Weiß nicht;1
+Mathematik;Was ergibt 2 + 2 + 2?;5;6;8;4;4
+Mathematik;Wie viel Cent sind 2 Euro?;100;125;150;200;4
+Mathematik;Welche Zahl kommt nach der 19?;17;18;20;30;3
+Mathematik;Wie viele Seiten hat ein Quadrat?;3;4;5;6;2
