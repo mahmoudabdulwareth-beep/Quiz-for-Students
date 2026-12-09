@@ -3,3 +3,4 @@ TestSpieler;0
 Anna;1
 ali;7
 Mewiufgie;4
+praxede;10
