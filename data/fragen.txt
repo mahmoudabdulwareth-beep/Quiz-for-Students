@@ -1,17 +1,17 @@
 # Format: Fach;Frage;Antwort1;Antwort2;Antwort3;Antwort4;RichtigeNummer(1-4)
 # Zeilen mit # sind Kommentare und werden ignoriert.
 
-# ENGLISCH (10 Fragen)
-Englisch;Was heißt "Hund" auf Englisch?;Cat;Dog;Mouse;Bird;2
-Englisch;Wie sagt man "Apfel" auf Englisch?;Apple;Banana;Orange;Pear;1
-Englisch;Welche Farbe ist "green"?;Rot;Blau;Gelb;Grün;4
-Englisch;Was ist die englische Zahl für "3"?;One;Two;Three;Four;3
-Englisch;Wie heißt "Schule" auf Englisch?;House;School;Store;Park;2
-Englisch;Was bedeutet "I am happy"?;Ich bin traurig;Ich bin müde;Ich bin glücklich;Ich bin hungrig;3
-Englisch;Wie sagt man "Wasser" auf Englisch?;Juice;Water;Milk;Tea;2
-Englisch;Was heißt "Mutter" auf Englisch?;Father;Brother;Sister;Mother;4
-Englisch;Welches englische Wort bedeutet "Buch"?;Pen;Book;Table;Chair;2
-Englisch;Was bedeutet "Good morning"?;Gute Nacht;Guten Abend;Guten Morgen;Auf Wiedersehen;3
+# MATHEMATIK (10 Fragen)
+Mathematik;Wie viel ist 5 + 3?;6;7;8;9;3
+Mathematik;Wie viel ist 12 - 5?;7;6;8;9;1
+Mathematik;Welche Zahl kommt nach 29?;28;31;32;30;4
+Mathematik;Welche Zahl ist gerade?;7;12;15;9;2
+Mathematik;Wie viele Ecken hat ein Dreieck?;2;4;3;5;3
+Mathematik;Wie viel ist 4 mal 5?;15;25;30;20;4
+Mathematik;Wie viel ist 18 geteilt durch 3?;6;9;5;4;1
+Mathematik;Wie viele Minuten hat eine Stunde?;30;60;90;100;2
+Mathematik;Wie viele Zentimeter hat ein Meter?;10;50;100;1000;3
+Mathematik;Lisa hat 10 Äpfel und verschenkt 4. Wie viele Äpfel hat sie noch?;4;5;7;6;4
 
 # DEUTSCH (10 Fragen)
 Deutsch;Welcher Buchstabe ist ein Vokal?;B;M;A;T;3
@@ -26,14 +26,14 @@ Deutsch;Welches Wort ist ein Verb (Tunwort)?;Tisch;springen;rot;Haus;2
 Deutsch;Wie schreibt man die Zahl "7" als Wort?;Sibn;Sieben;Siben;Siiben;2
 
 
-# MATHEMATIK (10 Fragen)
-Mathematik;Was ist 8 + 7?;15;14;16;17;1
-Mathematik;Wie viel ist 20 - 5?;10;15;20;25;2
-Mathematik;Was ist 3 * 4?;7;10;12;14;3
-Mathematik;Wie viel ist 10 / 2?;2;4;5;10;3
-Mathematik;Wie viele Ecken hat ein Dreieck?;2;3;4;5;2
-Mathematik;Was ist die größere Zahl: 45;45 oder 54?;54;Beide gleich;Weiß nicht;1
-Mathematik;Was ergibt 2 + 2 + 2?;5;6;8;4;4
-Mathematik;Wie viel Cent sind 2 Euro?;100;125;150;200;4
-Mathematik;Welche Zahl kommt nach der 19?;17;18;20;30;3
-Mathematik;Wie viele Seiten hat ein Quadrat?;3;4;5;6;2
+# ERDKUNDE (10 Fragen)
+Erdkunde;Was ist die Hauptstadt von Deutschland?;Hamburg;München;Berlin;Köln;3
+Erdkunde;Welcher ist der größte Ozean der Erde?;Atlantik;Indischer Ozean;Pazifik;Arktischer Ozean;3
+Erdkunde;Wie viele Kontinente gibt es auf der Erde?;5;6;7;8;3
+Erdkunde;Auf welchem Kontinent liegt Ägypten?;Asien;Europa;Afrika;Amerika;3
+Erdkunde;Welcher Fluss fließt durch Köln?;Donau;Elbe;Rhein;Main;3
+Erdkunde;Was ist die Hauptstadt von Frankreich?;Rom;Madrid;Paris;London;3
+Erdkunde;Wie heißt der höchste Berg der Welt?;Zugspitze;Mount Everest;Kilimandscharo;Alpen;2
+Erdkunde;Welche Farben hat die deutsche Flagge?;Rot-Weiß-Blau;Schwarz-Rot-Gold;Grün-Weiß-Rot;Schwarz-Gelb-Rot;2
+Erdkunde;Wo leben Pinguine in der freien Natur?;Am Nordpol;Am Südpol;In der Wüste;Im Regenwald;2
+Erdkunde;Welches Land ist für die Pizza bekannt?;Frankreich;Italien;Spanien;Griechenland;2
