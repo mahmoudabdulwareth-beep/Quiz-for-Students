@@ -23,7 +23,7 @@ public class Spiellogik{
       }
         
       // Verfügbare Fächer festlegen
-      String[] faecher = {"Englisch", "Deutsch", "Mathematik"};
+      String[] faecher = {"Deutsch", "Mathematik", "Erdkunde"};
         
 
       // User Story 1: Fach auswählen
